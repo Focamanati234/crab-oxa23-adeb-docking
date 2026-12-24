@@ -1,0 +1,13 @@
+receptor = 4JF4.pdbqt
+
+center_x = 10.697
+center_y = -5.115
+center_z = 4.193
+
+size_x = 20
+size_y = 20
+size_z = 20
+
+exhaustiveness = 8
+num_modes = 9
+energy_range = 3
