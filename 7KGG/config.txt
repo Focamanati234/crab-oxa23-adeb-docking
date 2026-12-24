@@ -1,0 +1,14 @@
+receptor = 7KGG.pdbqt
+ligand = MEROPENEM_3D.pdbqt
+
+center_x = 183.319
+center_y = 164.407
+center_z = 159.698
+
+size_x = 22
+size_y = 22
+size_z = 22
+
+exhaustiveness = 8
+num_modes = 9
+energy_range = 3
